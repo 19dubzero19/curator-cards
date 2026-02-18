@@ -31,8 +31,3 @@ Create a one-page static site with 3 Curator Cards about:
 - [x] 1 "Not to be confused with..." sentence per card
 - [x] 1 Accountability Note per card
 
-## Next Steps
-- [ ] Initialize git repository
-- [ ] Make meaningful commits (5+ required)
-- [ ] Deploy to GitHub Pages
-- [ ] Submit repo link
